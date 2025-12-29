@@ -28,7 +28,7 @@ public class Main {
         if (year % 4 == 0) {
             System.out.println(year + " год является високоным");
         } else if (year % 100 == 0) {
-            System.out.println(year + " год является високоным");
+            System.out.println(year + " не является високоным");
         } else if (year % 400 == 0) {
             System.out.println(year + " год является високоным");
         } else {
