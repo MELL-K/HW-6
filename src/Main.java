@@ -27,10 +27,10 @@ public class Main {
         int year = 2021; // переменная года
         if (year < 1584) {
             System.out.println("Год должен быть больше 1584");
-        } else if (year % 100 == 0) {
-            System.out.println(year + " год не является високоным");
         } else if (year % 400 == 0) {
             System.out.println(year + " год является високоным");
+        } else if (year % 100 == 0) {
+            System.out.println(year + " год не является високоным");
         } else if (year % 4 == 0) {
             System.out.println(year + " год является високоным");
         } else {
