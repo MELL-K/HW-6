@@ -24,7 +24,7 @@ public class Main {
         }
 
         System.out.println("Задача 3");
-        int year = 2021; // переменная года
+        int year = 2024; // переменная года
         if (year % 4 == 0) {
             System.out.println(year + " год является високоным");
         } else if (year % 100 == 0) {
